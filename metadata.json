@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SXAI",
+  "description": "A high-end personal assistant chatbot featuring dark mode, text messaging, voice messages, and real-time voice calls. Always addresses you as 'Boss'.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
